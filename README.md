@@ -49,14 +49,6 @@ This dashboard empowers stakeholders and data analysts with deep, actionable ins
 
 ---
 
-## 🚀 Getting Started & Installation
-
-1. **Clone the Repository**:
-   ```bash
-   git clone [https://github.com/your-username/powerbi-sales-analytics-dashboard.git](https://github.com/your-username/powerbi-sales-analytics-dashboard.git)
-
----
-
 ### <strong>Technologies Used</strong>
 * <strong>Power BI:</strong> Data modeling, DAX, and visualization.
 * <strong>Data Analysis:</strong> Trend identification and comparative analysis.
