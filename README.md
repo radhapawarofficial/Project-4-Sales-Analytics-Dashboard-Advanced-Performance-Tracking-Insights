@@ -49,11 +49,5 @@ This dashboard empowers stakeholders and data analysts with deep, actionable ins
 
 ---
 
-### <strong>Technologies Used</strong>
-* <strong>Power BI:</strong> Data modeling, DAX, and visualization.
-* <strong>Data Analysis:</strong> Trend identification and comparative analysis.
-
----
-
 ### <strong>Author</strong>
 Developed by <strong>Radha Pawar</strong>.
